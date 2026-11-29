@@ -120,6 +120,12 @@ section{padding:84px 0}
 .lang-grid div{padding:24px 20px 0 0;display:flex;flex-direction:column;gap:6px}
 .lang-grid b{font-family:var(--display);font-weight:600;font-size:26px}
 .lang-grid span{color:var(--soft);font-size:15px}
+.founder .wrap{display:flex;gap:32px;align-items:flex-start;max-width:820px}
+.founder img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:2px solid var(--halo);flex:none}
+.founder .wrap>div{display:flex;flex-direction:column;gap:14px}
+.founder p{color:var(--soft);font-size:18px}
+.founder .sign{color:var(--ink);font-family:var(--display);font-size:18px}
+@media (max-width:480px){.founder .wrap{flex-direction:column;gap:20px}}
 .close{background:
   radial-gradient(90% 120% at 50% 118%, rgba(230,180,92,.36) 0%, rgba(230,180,92,.08) 42%, transparent 66%),var(--deep);text-align:center}
 .close .wrap{display:flex;flex-direction:column;align-items:center;gap:18px}
@@ -206,6 +212,13 @@ footer a:hover{color:var(--ink)}
   <div class="wrap">
     <div class="sec-head"><h2>No seu idioma</h2><p>A Bíblia, as jornadas e a narração estão completas em três idiomas. Você troca quando quiser, dentro do app.</p></div>
     <div class="lang-grid"><div><b>Português</b><span>Almeida Revista e Corrigida · Bíblia Livre para Todos</span></div><div><b>English</b><span>World English Bible</span></div><div><b>Español</b><span>Versión Biblia Libre</span></div></div>
+  </div>
+</section>
+
+<section class="founder" id="founder">
+  <div class="wrap">
+    <img src="/assets/founder.jpg" width="120" height="120" alt="Marcelo Fortuna, fundador">
+    <div><h2>Por que o Noora existe</h2><p>Criei o Noora porque o meu próprio tempo com Deus vivia ficando para depois. Eu queria abrir o celular e encontrar a leitura, a reflexão e a oração do dia já prontas.</p><p>E ele tem um propósito além do app. Depois das taxas das lojas e do que custa manter e divulgar o Noora, o que ele arrecada é destinado a fundações que cuidam de crianças carentes no Brasil.</p><p class="sign">Marcelo Fortuna, fundador</p></div>
   </div>
 </section>
 
