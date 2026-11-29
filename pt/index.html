@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Noora: Bíblia e Oração</title>
-<meta name="description" content="Uma jornada guiada por vez: Escritura, reflexão e oração a cada dia, com áudio narrado. A Bíblia completa, versículo do dia e diário privado. Em português, inglês e espanhol.">
+<title>Noora: Devocional Diário, Bíblia e Oração</title>
+<meta name="description" content="Uma jornada guiada por vez: Escritura, reflexão e oração a cada dia, com áudio narrado. Em português, inglês e espanhol.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://getnoora.app/pt/">
 <link rel="alternate" hreflang="en" href="https://getnoora.app/">
@@ -15,14 +15,15 @@
 <meta name="theme-color" content="#1A0F30">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Noora">
-<meta property="og:title" content="Noora: Bíblia e Oração">
-<meta property="og:description" content="Uma jornada guiada por vez: Escritura, reflexão e oração a cada dia, com áudio narrado. A Bíblia completa, versículo do dia e diário privado. Em português, inglês e espanhol.">
+<meta property="og:title" content="Noora: Devocional Diário, Bíblia e Oração">
+<meta property="og:description" content="Uma jornada guiada por vez: Escritura, reflexão e oração a cada dia, com áudio narrado. Em português, inglês e espanhol.">
 <meta property="og:url" content="https://getnoora.app/pt/">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://getnoora.app/#org", "name": "Noora", "legalName": "Sett Deal LLC", "url": "https://getnoora.app/", "email": "hello@getnoora.app"}, {"@type": "MobileApplication", "name": "Noora: Bible & Prayer", "operatingSystem": "iOS, Android", "applicationCategory": "ReferenceApplication", "url": "https://getnoora.app/", "installUrl": "https://apps.apple.com/app/id6777711341", "publisher": {"@id": "https://getnoora.app/#org"}, "inLanguage": ["en", "pt", "es"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}</script>
 <style>
 :root{
   /* Layout: céu de madrugada em uma coluna larga; herói em duas colunas (texto + telefone),
@@ -112,6 +113,7 @@ section{padding:84px 0}
 .plan li{padding-left:22px;position:relative}
 .plan li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;border:1.5px solid var(--halo)}
 .plan.prem li::before{background:var(--halo)}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--noche);background:var(--halo);border-radius:999px;padding:3px 10px;margin-bottom:10px}
 .fine{margin-top:18px;font-size:14px;color:var(--soft)}
 .lang{background:var(--noche)}
 .lang-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
@@ -165,7 +167,7 @@ footer a:hover{color:var(--ink)}
         <h1>Um tempo com Deus que acontece de verdade.</h1>
         <p class="lede">O Noora traz uma jornada guiada por vez. Cada dia tem uma leitura da Escritura, uma reflexão e uma oração, narradas para quem prefere ouvir.</p>
         <div class="stores"><a class="store primary" href="https://apps.apple.com/app/id6777711341"><small>Baixar na</small><strong>App Store</strong></a><a class="store ghost" href="https://play.google.com/store/apps/details?id=app.getnoora"><small>Disponível no</small><strong>Google Play</strong></a></div>
-        <p class="note">Grátis para instalar. Sua primeira jornada completa é gratuita, com áudio.</p>
+        <p class="note">Grátis para instalar. Sua primeira jornada completa é gratuita, com áudio. Sem anúncios. Seu diário é privado e só seu.</p>
       </div>
       <div class="phone" aria-hidden="true">
         <div class="screen">
@@ -194,7 +196,7 @@ footer a:hover{color:var(--ink)}
     <div class="sec-head"><h2>Grátis e Premium</h2></div>
     <div class="plans">
       <div class="plan"><div><h3>Grátis</h3><p class="sub">Sem cartão, sem prazo de teste</p></div><ul><li>A Bíblia completa</li><li>Versículo do dia</li><li>Sua primeira jornada completa, com áudio</li><li>Diário privado</li><li>Sequência de leitura</li></ul></div>
-      <div class="plan prem"><div><h3>Noora Premium</h3><p class="sub">R$ 19,90 por mês ou R$ 129,90 por ano</p></div><ul><li>Todas as jornadas guiadas, com áudio</li><li>Oração personalizada, escrita para o que você está vivendo</li><li>Novas jornadas conforme são lançadas</li></ul></div>
+      <div class="plan prem"><div><span class="tag">Todas as jornadas</span><h3>Noora Premium</h3><p class="sub">R$ 19,90 por mês ou R$ 129,90 por ano. O plano anual sai cerca de 45% mais barato. Cancele quando quiser nas configurações da loja.</p></div><ul><li>Todas as jornadas guiadas, com áudio</li><li>Oração personalizada, escrita para o que você está vivendo</li><li>Novas jornadas conforme são lançadas</li></ul></div>
     </div>
     <p class="fine">Preços para o Brasil. A loja mostra o valor na sua moeda antes de você assinar.</p>
   </div>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Noora: Biblia y Oración</title>
-<meta name="description" content="Un camino guiado a la vez: Escritura, reflexión y oración cada día, con audio narrado. La Biblia completa, versículo del día y diario privado. En español, portugués e inglés.">
+<title>Noora: Devocional Diario, Biblia y Oración</title>
+<meta name="description" content="Un camino guiado a la vez: Escritura, reflexión y oración cada día, con audio narrado. En español, portugués e inglés.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://getnoora.app/es/">
 <link rel="alternate" hreflang="en" href="https://getnoora.app/">
@@ -15,14 +15,15 @@
 <meta name="theme-color" content="#1A0F30">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Noora">
-<meta property="og:title" content="Noora: Biblia y Oración">
-<meta property="og:description" content="Un camino guiado a la vez: Escritura, reflexión y oración cada día, con audio narrado. La Biblia completa, versículo del día y diario privado. En español, portugués e inglés.">
+<meta property="og:title" content="Noora: Devocional Diario, Biblia y Oración">
+<meta property="og:description" content="Un camino guiado a la vez: Escritura, reflexión y oración cada día, con audio narrado. En español, portugués e inglés.">
 <meta property="og:url" content="https://getnoora.app/es/">
 <meta property="og:locale" content="es_LA">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://getnoora.app/#org", "name": "Noora", "legalName": "Sett Deal LLC", "url": "https://getnoora.app/", "email": "hello@getnoora.app"}, {"@type": "MobileApplication", "name": "Noora: Bible & Prayer", "operatingSystem": "iOS, Android", "applicationCategory": "ReferenceApplication", "url": "https://getnoora.app/", "installUrl": "https://apps.apple.com/app/id6777711341", "publisher": {"@id": "https://getnoora.app/#org"}, "inLanguage": ["en", "pt", "es"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}</script>
 <style>
 :root{
   /* Layout: céu de madrugada em uma coluna larga; herói em duas colunas (texto + telefone),
@@ -112,6 +113,7 @@ section{padding:84px 0}
 .plan li{padding-left:22px;position:relative}
 .plan li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;border:1.5px solid var(--halo)}
 .plan.prem li::before{background:var(--halo)}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--noche);background:var(--halo);border-radius:999px;padding:3px 10px;margin-bottom:10px}
 .fine{margin-top:18px;font-size:14px;color:var(--soft)}
 .lang{background:var(--noche)}
 .lang-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
@@ -165,7 +167,7 @@ footer a:hover{color:var(--ink)}
         <h1>Un tiempo con Dios que sí sucede.</h1>
         <p class="lede">Noora te ofrece un camino guiado a la vez. Cada día trae una lectura de la Escritura, una reflexión y una oración, narradas si prefieres escuchar.</p>
         <div class="stores"><a class="store primary" href="https://apps.apple.com/app/id6777711341"><small>Descargar en el</small><strong>App Store</strong></a><a class="store ghost" href="https://play.google.com/store/apps/details?id=app.getnoora"><small>Disponible en</small><strong>Google Play</strong></a></div>
-        <p class="note">Gratis para instalar. Tu primer camino completo es gratuito, con audio.</p>
+        <p class="note">Gratis para instalar. Tu primer camino completo es gratuito, con audio. Sin anuncios. Tu diario es privado y solo tuyo.</p>
       </div>
       <div class="phone" aria-hidden="true">
         <div class="screen">
@@ -194,7 +196,7 @@ footer a:hover{color:var(--ink)}
     <div class="sec-head"><h2>Gratis y Premium</h2></div>
     <div class="plans">
       <div class="plan"><div><h3>Gratis</h3><p class="sub">Sin tarjeta, sin plazo de prueba</p></div><ul><li>La Biblia completa</li><li>Versículo del día</li><li>Tu primer camino completo, con audio</li><li>Diario privado</li><li>Racha de lectura</li></ul></div>
-      <div class="plan prem"><div><h3>Noora Premium</h3><p class="sub">Suscripción mensual o anual</p></div><ul><li>Todos los caminos guiados, con audio</li><li>Oración personalizada, escrita para lo que estás viviendo</li><li>Nuevos caminos a medida que se publican</li></ul></div>
+      <div class="plan prem"><div><span class="tag">Todos los caminos</span><h3>Noora Premium</h3><p class="sub">Suscripción mensual o anual. Cancela cuando quieras en la configuración de tu tienda.</p></div><ul><li>Todos los caminos guiados, con audio</li><li>Oración personalizada, escrita para lo que estás viviendo</li><li>Nuevos caminos a medida que se publican</li></ul></div>
     </div>
     <p class="fine">La tienda muestra el precio en tu moneda antes de suscribirte.</p>
   </div>
