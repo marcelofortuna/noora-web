@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Noora: Devocional Diario, Biblia y Oración</title>
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <meta name="description" content="Un camino guiado a la vez: Escritura, reflexión y oración cada día, con audio narrado. En español, portugués e inglés.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://getnoora.app/es/">
@@ -54,8 +55,7 @@ p{margin:0}
   linear-gradient(180deg,var(--deep) 0%,var(--noche) 78%,#3A2460 100%)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0}
 .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:24px;color:var(--ink);text-decoration:none}
-.sun{width:26px;height:26px;border-radius:50%;background:var(--deep);border:1.5px solid var(--halo);position:relative;overflow:hidden;flex:none}
-.sun::after{content:"";position:absolute;left:50%;bottom:-9px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--halo)}
+.sun{width:26px;height:26px;flex:none;display:block}
 .navs{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 .navs a{color:var(--soft);text-decoration:none;font-size:15px}
 .navs a:hover{color:var(--ink)}
@@ -159,7 +159,7 @@ footer a:hover{color:var(--ink)}
 <div class="top">
   <div class="wrap">
     <header class="bar">
-      <a class="brand" href="/es/"><span class="sun" aria-hidden="true"></span>Noora</a>
+      <a class="brand" href="/es/"><img class="sun" src="/assets/logo-mark.svg" alt="" width="26" height="26">Noora</a>
       <nav class="navs" aria-label="Biblia y Oración">
         <a href="#day">Cómo es un día</a>
         <a href="#plans">Gratis y Premium</a>
